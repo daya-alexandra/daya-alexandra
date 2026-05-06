@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hey 👋, I'm Alexandra!
 
-<!--
-**daya-alexandra/daya-alexandra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Glad to see you here!
 
-Here are some ideas to get you started:
+I'm studying AI and Behavioral Economics at ITMO University and building my foundation in Data Science, Machine Learning and MLOps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm especially interested in applied ML projects connected with mobility, transport systems and demand forecasting.
+
+### Rapidfire
+
+- 🎓 I'm studying at ITMO University
+- 💜 I'm currently studying Data Science at @SENATOROVAI
+- 🌱 I'm learning ML, MLOps, optimization and big data technologies
+- 🚕 I'm exploring mobility and demand forecasting through hands-on projects
+- 🛠️ I'm building my GitHub portfolio one project at a time
+- ⚡ Fun fact: I like when data helps explain how people, cities and systems move
