@@ -9,7 +9,6 @@ I'm especially interested in applied ML projects connected with mobility, transp
 ### Rapidfire
 
 - 🎓 I'm studying at ITMO University
-- 💜 I'm currently studying Data Science at @SENATOROVAI
 - 🌱 I'm learning ML, MLOps, optimization and big data technologies
 - 🚕 I'm exploring mobility and demand forecasting through hands-on projects
 - 🛠️ I'm building my GitHub portfolio one project at a time
